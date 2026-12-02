@@ -1,0 +1,18 @@
+{
+  "category": "smart-home",
+  "short_description": "A wheel remote for Philips Hue lights: pick a room, set a scene in its own colours, switch and dim.",
+  "description": "Scene Dial turns the BUSY Bar into a remote for your Philips Hue lights. It talks to your **Philips Hue bridge** directly, on your home network: no account, no cloud service, no hub in between, no phone.\n\nTurn the wheel to a room, press Start/Pause to switch it on or off, press OK to see the room's scenes and set one, hold OK to dim. The display shows the room's name and its state in words: On 80%, Some on, Off.\n\nEach scene shows its own colours, read from your bridge, so you see what a scene looks like before you set it. Set it, and a band of those colours sweeps across the display.\n\n## Set up, with no typing\n\n- Open the app and press **OK** to find your bridge.\n- Press the large button on your bridge when the bar shows it.\n- That is all. The bar remembers the bridge.\n\nIf the search does not find your bridge, type its address into the app's **Bridge address** setting in the BUSY Bar's web page. The app shows the bar's own address for it, and picks up the change within seconds.\n\nNo bridge? Press **Start/Pause** on the first screen to try every screen with a made-up demo home. Already paired? Turn on the **Demo home** setting.\n\n## Controls\n\n- **Wheel**: pick a room, a scene, or a brightness.\n- **OK**: open a room's scenes, or set a scene.\n- **Hold OK**: brightness for the room, down to off.\n- **Start/Pause**: the room on or off.\n- **Back**: back to the rooms, or leave.\n- **Hold OK when something is wrong**: set up again (find the bridge anew, or open the demo home).\n\nThe back display shows the whole list: every room with its state, or the scenes of the open room, and names every control of the screen at its foot. The first launch shows short tips, one control each; set **Show tips** to Always to see them every time. A few seconds after the wheel stops, the pictures slow down, so the bar stays calm on a desk.\n\n## Good to know\n\n- Rooms and zones are listed; zones can be hidden in the settings.\n- Homes with hundreds of scenes are fine: the list is read piece by piece.\n- If the bridge cannot be reached, the bar says so and tries again by itself.\n- The bridge must accept plain local connections (HTTP). A bridge that only accepts secure connections is reported on the bar.\n- Emulator-tested on firmware 1.5.1 and 1.4.1, with a stand-in bridge, the demo home and a real bridge.\n\n## Privacy\n\n- **Finding the bridge** sends one request to the bridge maker's public search service (discovery.meethue.com). The request carries no data from the app; the service answers with the bridges it knows on the network the request comes from. It is sent only when you press OK on the first screen. Type the bridge's address in the settings to skip it.\n- Everything else stays on your home network, between the bar and your bridge.\n- The key your bridge gives the app is kept on the bar and sent only to your bridge.\n- Full privacy policy: [PRIVACY.md](https://github.com/DeepShift-Dev/busybar-scene-dial/blob/main/PRIVACY.md)",
+  "changelog": "First release: rooms and zones, scenes shown in their own colours, on and off, brightness, pairing with the bridge's button, a demo home to try it without a bridge, and first-launch tips that can be shown again.",
+  "screenshots": [
+    "screenshots/front-1.png",
+    "screenshots/front-2.png",
+    "screenshots/front-3.png",
+    "screenshots/front-4.png",
+    "screenshots/front-5.png"
+  ],
+  "back_screenshots": [
+    "screenshots/back-1.png",
+    "screenshots/back-2.png",
+    "screenshots/back-3.png"
+  ]
+}

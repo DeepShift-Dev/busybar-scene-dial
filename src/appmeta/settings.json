@@ -1,0 +1,56 @@
+{
+  "format_version": 1,
+  "version": 4,
+  "fields": {
+    "bridge": {
+      "type": "string",
+      "label": "Bridge address",
+      "description": "Leave empty and the app can find your bridge by asking the bridge maker's online finder; the privacy note says what that shares. Or type the bridge's address, such as 192.168.1.20, and the app asks no one.",
+      "max_length": 60,
+      "default": ""
+    },
+    "demo": {
+      "type": "boolean",
+      "label": "Demo home",
+      "description": "On: the app opens a made-up home to try it out, and never contacts your bridge. Off: your own lights. Your bridge stays paired either way.",
+      "default": false
+    },
+    "zones": {
+      "type": "boolean",
+      "label": "Show zones",
+      "description": "On: after the rooms, the list also shows zones, the groups of lights you made in your lights' own app.",
+      "default": true
+    },
+    "step": {
+      "type": "integer",
+      "label": "Wheel step",
+      "description": "Percent of brightness one click of the wheel adds or takes.",
+      "default": 10,
+      "min": 5,
+      "max": 25,
+      "step": 5
+    },
+    "sounds": {
+      "type": "boolean",
+      "label": "Sounds",
+      "description": "On: a soft click when a room is switched or a scene set, a soft low note at either end of brightness, three notes when the bridge pairs, a low note when a command fails.",
+      "default": true
+    },
+    "tips": {
+      "type": "enum",
+      "label": "Show tips",
+      "description": "Once: the tips show the first time the app opens. Always: they show every time it opens.",
+      "options": [
+        {
+          "value": "once",
+          "label": "Once"
+        },
+        {
+          "value": "always",
+          "label": "Always"
+        }
+      ],
+      "default": "once"
+    }
+  }
+}
